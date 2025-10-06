@@ -69,7 +69,7 @@ templating is located in [`/index.html`](./index.html). Static files reside in
 [`/public`](./public).
 
 The wiki used for gathering all the necessary village info used can be viewed
-[here](mc_wiki). The scraping logic is located in in [`/bin/gen`](./bin/gen).
+[here][mc_wiki]. The scraping logic is located in in [`/bin/gen`](./bin/gen).
 MediaWiki API is used for finding info about villages e.g. all structure types &
 loot tables and to generate JSON files.
 
@@ -81,7 +81,7 @@ loot tables and to generate JSON files.
 
 # Deployment
 
-Deployed with [Cloudflare Workers](cf_workers) only using [static
+Deployed with [Cloudflare Workers][cf_workers] only using [static
 assets][cf_workers_static_assets]. The [Cloudflare Vite
 plugin][cf_workers_vite_plugin] merges our [config file](./wrangler.toml) and
 generates all the necessary files at build time to deploy correctly.
